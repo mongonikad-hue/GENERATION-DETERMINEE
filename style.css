@@ -1,0 +1,288 @@
+/* ---------- BASE & TYPOGRAPHIE ---------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root {
+    --orange: #ffe607;
+}
+body {
+    font-family: 'Playfair Display', sans-serif;
+    background: #fdfdfd;
+    color: #1e2a3a;
+    scroll-behavior: smooth;
+}
+
+
+/* ---------- NAVBAR  ---------- */
+.navbar {
+    background: rgba(10, 15, 31, 0.95) !important;
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(255, 230, 7, 0.2);
+}
+
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    text-decoration: none;
+}
+
+.brand-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.1;
+}
+
+.brand-gen {
+    font-family: 'Playfair Display', serif;
+    font-weight: 800;
+    font-size: 1.2rem;
+    color: #2054e3;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.brand-det {
+    font-family: 'Playfair Display', serif;
+    font-weight: 800;
+    font-size: 1.2rem;
+    color: var(--orange);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.navbar-nav .nav-link,
+.navbar-nav .nav-link.active {
+    color: #ffffff !important;
+}
+
+.navbar-nav .nav-link:hover {
+    color: var(--orange) !important;
+}
+.button,
+.button:link,
+.button:visited,
+.button:hover,
+.button:active,
+.button:focus {
+    color: #25D366 !important;
+    text-decoration: none;
+}
+
+.button * {
+    color: inherit !important;
+}
+
+/* ---------- home (images, titres) ---------- */
+#accueil {
+    position: relative;
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)),
+                url('/GENERATION\ DETERMINEE.png') center/cover no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+    overflow: hidden;
+    color: #ffffff;
+    
+}
+#accueil .btn {
+    display: inline-block;
+    padding: 15px 45px;
+    background: linear-gradient(#ffe607, #ffe700);
+    color: #0a2f6c;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+    box-shadow: 0 10px 30px rgba(255, 107, 107, 0.3);
+    border: none;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+/* ---------- SECTIONS GÉNÉRALES ---------- */
+section {
+    padding: 5rem 0;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+    position: relative;
+    color: #0a2f6c;
+}
+
+.section-title:after {
+    content: '';
+    display: block;
+    width: 80px;
+    height: 3px;
+    background: var(--orange);
+    margin: 15px auto 0;
+    border-radius: 10px;
+}
+
+/* ---------- CARTES (blanches, ombragées) ---------- */
+.card {
+    background: #ffffff;
+    border: none;
+    border-radius: 24px;
+    transition: all 0.3s ease;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+    color: #1e2a3a;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 25px 40px rgba(0, 0, 0, 0.15);
+}
+
+.card i {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+/* Icônes respectant la charte (bleu / jaune) */
+.card .bi-shield-check,
+.card .bi-people,
+.card .bi-people-fill,
+.card .bi-briefcase-fill {
+    color: #0a2f6c !important;
+}
+
+.card .bi-megaphone,
+.card .bi-rocket-takeoff,
+.card .bi-lightning-charge-fill {
+    color: var(--orange) !important;
+}
+
+/* ---------- SECTION PROBLÈME ---------- */
+#probleme {
+    background: #ffffff;
+    margin: 1rem;
+}
+
+#probleme i {
+    color: var(--orange);
+    font-size: 1.5rem;
+    margin-right: 12px;
+}
+
+#probleme ul li {
+    background: rgba(11, 53, 121, 0.05);
+    margin-bottom: 12px;
+    padding: 8px 16px;
+    border-radius: 60px;
+    transition: 0.2s;
+    color: #1e2a3a;
+}
+
+#probleme ul li:hover {
+    background: rgba(255, 230, 7, 0.765);
+    transform: translateX(6px);
+}
+
+/* ---------- BOUTON WHATSAPP PRINCIPAL (rond, dégradé) ---------- */
+#contact .btn-success {
+    background: radial-gradient(circle at 30% 20%, #25D366, #128C7E);
+    border: none;
+    width: 80px !important;
+    height: 80px !important;
+    box-shadow: 0 12px 25px rgba(37, 211, 102, 0.4);
+    transition: all 0.3s ease;
+}
+
+#contact .btn-success i {
+    font-size: 3.5rem;
+    color: white;
+}
+
+#contact .btn-success:hover {
+    transform: scale(1.05);
+    background: var(--orange);
+    box-shadow: 0 20px 35px rgba(7, 255, 65, 0.5);
+}
+
+#contact .btn-success:hover i {
+    color: #0a0f1f;
+}
+
+/* ---------- FOOTER (clair, touches jaunes) ---------- */
+footer {
+    background: #0a2f6c;
+    border-top: 1px solid rgba(10, 47, 108, 0.15);
+    color: #ffffff;
+}
+
+footer a,
+footer .text-dark {
+    transition: 0.2s;
+    color: #1e2a3a;
+}
+
+footer .list-unstyled,
+footer .list-unstyled li {
+    list-style: none !important;
+    padding-left: 0 !important;
+    margin-left: 0 !important;
+}
+
+footer .social-icons a {
+    background: rgba(10, 15, 31, 0.95);
+    border-radius: 50%;
+    width: 38px;
+    height: 38px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+footer .rapides-link,
+footer .rapides-active {
+  color: #ffffff !important;
+}
+footer .rapides-link:hover {
+  color: var(--orange) !important;
+}
+
+footer .d-flex a:hover {
+    color: #68731d;
+}
+
+.list-unstyled li a:hover {
+    color: var(--orange) !important;
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 768px) {
+    .carousel-caption {
+        width: 80%;
+        left: 10%;
+        bottom: 20%;
+        text-align: center;
+    }
+    .carousel-caption h5 {
+        font-size: 1.5rem;
+    }
+    .section-title {
+        font-size: 1.8rem;
+    }
+    #contact .btn-success {
+        width: 80px !important;
+        height: 80px !important;
+    }
+    #contact .btn-success i {
+        font-size: 2.5rem;
+    }
+}
+
+/* ---------- ANCRES POUR NAVBAR STICKY ---------- */
+section[id] {
+    scroll-margin-top: 80px;
+}
